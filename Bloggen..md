@@ -11,4 +11,4 @@ Målgruppen för denna bloggen är dem personer med ett visst motorintresse och 
 Dem som besöker sidan kan vara unga gamla det som avgör är deras intresse. Det gör att sidan behöver vara anpassad till en stor variation aversioner. Det är för att unga och gamla har olika erfarenheter i bloggar och de gör att man behöver anpassa sidan så den är till för alla så alla kan med och läsa bloggen.
 
 ## Mockup
-![](/Users/sebastianenglokk/Desktop/Untitled-1.jpg)
+![](/Users/sebastianenglokk/Desktop/Untitled-1.png)
