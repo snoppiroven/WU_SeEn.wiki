@@ -11,4 +11,9 @@ Målgruppen för denna bloggen är dem personer med ett visst motorintresse och 
 Dem som besöker sidan kan vara unga gamla det som avgör är deras intresse. Det gör att sidan behöver vara anpassad till en stor variation aversioner. Det är för att unga och gamla har olika erfarenheter i bloggar och de gör att man behöver anpassa sidan så den är till för alla så alla kan med och läsa bloggen.
 
 ## Mockup
-![](/Users/sebastianenglokk/Desktop/Untitled-1.pdf)
+
+## Anpassningar
+Färgerna som är i mockupen är inte dem färger som kommer vara på den färdiga sidan utan dem färger som kommer vara på den färdiga sidan är svart och orange/gul. På mockupen så har jag visat hur sidan ska se ut och som sagt inte färgvalet. Sen själva meny baren kommer ha en sådan funktion att den blir mindre när man scrollar ner så att den inte är så stor. Så att säga så behöver inte logon vara med hela tiden när man scrollar på sidan. De som man helst vill ha med ner är länkarna till olika sidor på bloggen. Alla olika sidor bloggen betår av kommer se likadana ut skillnaden är innehållet.
+
+## Sitemap
+![](/Users/sebastianenglokk/Desktop/Namnlös teckning.pdf)
