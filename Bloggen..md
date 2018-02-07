@@ -17,3 +17,6 @@ Färgerna som är i mockupen är inte dem färger som kommer vara på den färdi
 
 ## Sitemap
 (https://docs.google.com/document/d/1e3Z1P8xhiBmSrwFWv4Swm6vW8xipaONag82Q8p9eQuk/edit)
+
+## Saker jag ändrat
+Jag har ändrat lite på utseendet jag har inte dem färgerna jag hade på mockupen sen har jag inte en logo där jag satte ut logo i mockupen sen har jag lagt till en funktion där navven byter plats beroende på hur stor sida man har uppe för att försöka hjälpa till att det ska se bättre ut och att man på ett enklare sätt ska kunna läsa bloggen. Annars är det i princip som på mockupen.
